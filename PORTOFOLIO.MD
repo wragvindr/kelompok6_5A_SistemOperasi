@@ -44,7 +44,7 @@ Proyek ini bukan karya pribadi sepenuhnya. Bagian yang saya kerjakan dijelaskan 
 | --- | --- |
 | `scripts/backup.sh` | https://github.com/SO-Kelompok6/kelompok6_5A_SistemOperasi/commit/bf44cee |
 | Bukti pengujian (`evidence/KasusUji2.log`) | https://github.com/SO-Kelompok6/kelompok6_5A_SistemOperasi/commit/bf44cee |
-| Commit akhir repository pribadi | https://github.com/wragvindr/kelompok6_5A_SistemOperasi |
+| Commit akhir repository pribadi | https://github.com/wragvindr/kelompok6_5A_SistemOperasi/commit/4a562dcadded522490e84e4e206d86d29ccf4d28 |
 
 ## Skenario Individu: Pembuatan Arsip dan Kompresi Data
 
