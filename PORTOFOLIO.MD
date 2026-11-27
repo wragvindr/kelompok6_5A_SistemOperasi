@@ -16,11 +16,11 @@ https://github.com/SO-Kelompok6/kelompok6_5A_SistemOperasi
 
 | Nama | NIM | Komponen |
 | --- | --- | --- |
-| Dimah Alika Cahyani | 2510512014 | Validasi sumber dan parameter |
+| Dimah Alika Cahyani | 2510512014 | [ISI] |
 | Audira Syifa Amalia Rasyid | 2510512011 | Pembuatan arsip dan kompresi data |
-| Lucky Ardillah | 2510512029 | Pemulihan data (restore) dan verifikasi |
-| Dinda Azzahra | 2510512035 | Pembatasan akses Docker dan penguncian (locking) |
-| Alya Dyah Sari | 2510512036 | Verifikasi integritas data dan checksum |
+| Lucky Ardillah | 2510512029 | [ISI] |
+| Dinda Azzahra | 2510512035 | [ISI] |
+| Alya Dyah Sari | 2510512036 | [ISI] |
 
 Proyek ini bukan karya pribadi sepenuhnya. Bagian yang saya kerjakan dijelaskan di bawah.
 
